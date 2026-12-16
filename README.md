@@ -14,7 +14,7 @@ Una modesta applicazione web locale per estrarre deck casuali di Yu-Gi-Oh! suddi
 - **Ripristino per categoria:** rende nuovamente disponibili i deck copiati della sola categoria selezionata.
 - **Salvataggio nel browser:** lo stato dei deck copiati è conservato in `localStorage` sul dispositivo e nel browser utilizzato.
 
-## Come usarlo
+## Uso inteso
 
 1. Scarica o clona il progetto.
 2. Apri `EstraiDeck.html` con un browser moderno.
