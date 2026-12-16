@@ -34,3 +34,5 @@ Non è necessario installare dipendenze o avviare un server. Per visualizzare de
 
 - I deck copiati vengono registrati separatamente per browser e dispositivo; cancellare i dati del browser o usare un altro browser azzera questo stato locale.
 - Le informazioni esterne sulle carte possono non essere disponibili se YGOPRODeck o la connessione Internet non sono raggiungibili. L’estrazione e la visualizzazione delle decklist restano disponibili.
+- I mazzi anche all'interno della stessa categoria presentano power level diversi sulla base dei supporti usciti negli anni successivi.
+- L'appartenenza a una serie non presuppone la presenza di carte di solo quella serie; il criterio per la decisione è la data di uscita dell'archetipo a cui poi possono essere aggiunti supporti postumi che sinergizzano.
